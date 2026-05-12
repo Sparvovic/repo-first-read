@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Repo First Read report mockup</title>
+  <desc id="desc">A repo onboarding brief with readiness score, stack signals, commands, risks, and Codex prompt.</desc>
+  <rect width="1200" height="720" fill="#f6f7f8"/>
+  <rect x="72" y="60" width="1056" height="600" rx="20" fill="#ffffff" stroke="#d7dce2"/>
+  <text x="112" y="126" font-family="Inter, Arial, sans-serif" font-size="35" font-weight="700" fill="#20242a">First Read Brief</text>
+  <text x="112" y="166" font-family="Inter, Arial, sans-serif" font-size="18" fill="#657080">sample-node-app · agent-ready onboarding</text>
+  <rect x="886" y="92" width="164" height="88" rx="16" fill="#1f5b79"/>
+  <text x="968" y="144" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">91</text>
+  <text x="968" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" fill="#d9edf6">agent-ready</text>
+  <rect x="112" y="224" width="300" height="126" rx="12" fill="#edf6f9"/>
+  <rect x="450" y="224" width="300" height="126" rx="12" fill="#f5f2ea"/>
+  <rect x="788" y="224" width="300" height="126" rx="12" fill="#f0f4ee"/>
+  <text x="138" y="268" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#1f5b79">Read first</text>
+  <text x="138" y="302" font-family="Inter, Arial, sans-serif" font-size="15" fill="#354551">README · AGENTS · src/index.js</text>
+  <text x="476" y="268" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#60491e">Commands</text>
+  <text x="476" y="302" font-family="Inter, Arial, sans-serif" font-size="15" fill="#4d4435">npm install · npm run test · build</text>
+  <text x="814" y="268" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#2e5c33">Risks</text>
+  <text x="814" y="302" font-family="Inter, Arial, sans-serif" font-size="15" fill="#3f4c40">Lockfile absent · verify install path</text>
+  <text x="112" y="410" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#20242a">Architecture map</text>
+  <text x="112" y="452" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" fill="#334052">src/        2 files</text>
+  <text x="112" y="486" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" fill="#334052">tests/      1 file</text>
+  <text x="112" y="520" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" fill="#334052">README.md   setup and architecture notes</text>
+  <text x="112" y="588" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#20242a">Codex prompt</text>
+  <rect x="112" y="612" width="756" height="34" rx="8" fill="#20242a"/>
+  <text x="134" y="635" font-family="IBM Plex Mono, Consolas, monospace" font-size="14" fill="#ffffff">Read FIRST_READ.md before editing. Run the narrowest validation command.</text>
+</svg>

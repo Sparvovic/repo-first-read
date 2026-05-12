@@ -1,0 +1,27 @@
+{
+  "name": "repo-first-read",
+  "version": "0.1.0",
+  "description": "Deterministic codebase briefing tool that gives AI coding agents the first hour of repo onboarding in one command.",
+  "type": "module",
+  "bin": {
+    "repo-first-read": "./src/cli.mjs"
+  },
+  "scripts": {
+    "demo": "node src/cli.mjs scan examples/sample-node-app --out validation/sample-first-read.md",
+    "test": "node --test",
+    "validate": "npm test && npm run demo"
+  },
+  "keywords": [
+    "codex",
+    "repo-onboarding",
+    "ai-agents",
+    "developer-tools",
+    "architecture-map",
+    "local-first"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
